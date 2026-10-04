@@ -11,6 +11,15 @@ This repo is one half of a two-repo system. **It does nothing on its own
 without JD's hardware and the ARC skill sending it requests** — see that
 repo's README for the other half.
 
+## Demo Links
+A **LinkedIn** post has been made showcasing the working of this robot ad its features. It consists of a main post and 3 mini demo posts.
+
+1) [`Main Post`](https://lnkd.in/p/dRd_6HXp)
+2) [`Emotion (Tsundere Personality) Showcase`](https://lnkd.in/p/dV7bFA94)
+3) [`Actions (Fitness Coach Personality) Showcase`](https://lnkd.in/p/dXTK29bc)
+
+4) [`Basic Working (Teacher Personality) Showcase`](https://lnkd.in/p/d9SGB7uf)
+
 ## Architecture
 
 Vertically-sliced modules, each owning one concern:
